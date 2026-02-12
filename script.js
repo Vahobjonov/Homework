@@ -1,17 +1,9 @@
-var type = prompt("Ismingizni kiriting").trim();
-if (type === "") {   
-  alert("Ismingizni kiritmadingiz")
-}else{
-    type = type.trim();
-    if(type.length < 3){
-        alert("Ismni Uzunroq qiling")
-    } else{
-        alert("Salom" + " " + type)
+// var namee = prompt("Enter name").trim();
+// alert(namee.slice(-1));
+// console.log(namee.length)
 
-        var ins = prompt("Nima uchun institutga kirishni xohlaysiz")
-        if (ins && ins.trim() !== "")
-            var Ozgartirish = ins.replace(/universitet/gi, "alicode")
-               alert("Natija: " + natija);
 
-        }
-  }
+var text  = prompt("Enter name").trim();
+var firstText = text.slice(0)
+alert(firstText.toLowerCase(0));
+console.log(firstText.toUpperCase());
